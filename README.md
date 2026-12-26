@@ -5,6 +5,7 @@
 <h1 align="center">OneBay</h1>
 <p align="center"><strong>A commuter-first transit planning prototype for Tampa Bay.</strong></p>
 <p align="center">
+  <a href="https://codespaces.new/jasondcaf/onebay?ref=main"><strong>Open OneBay in Codespaces</strong></a> ·
   <a href="https://github.com/jasondcaf/onebay">Application source</a> ·
   <a href="assets/onebay-subway-map.svg">Subway diagram</a> ·
   <a href="docs/PROJECT.md">Project walkthrough</a>
@@ -13,6 +14,18 @@
 OneBay explores how existing transit, proposed elevated rail, local shuttles and cross-bay express connections could work together. It combines a rider-facing app with a planning model, making routes, transfer walks, departure clocks and assumptions visible in one place.
 
 This repository is the visual portfolio. The application and its development history live in **[jasondcaf/onebay](https://github.com/jasondcaf/onebay)**. Screenshots here show the implemented planning prototype, including the [through-express implementation](https://github.com/jasondcaf/onebay/pull/8), now merged into the application's main branch.
+
+## Open the system
+
+**[Open OneBay in GitHub Codespaces](https://codespaces.new/jasondcaf/onebay?ref=main)**
+
+Already have a OneBay workspace? Open it from **[Your Codespaces](https://github.com/codespaces)**.
+
+1. Open your existing OneBay Codespace, or create one on `main` using the link above.
+2. From the repository root, run `npm run web`.
+3. Wait for **OneBay is ready on port 8081**, then choose **Ports → 8081 → Open in Browser**. Keep the terminal running.
+
+First setup can take several minutes. GitHub sign-in and access to the private **jasondcaf/onebay** repository are required. The app's forwarded address works while the Codespace and its server are running.
 
 ## Inside the app
 
